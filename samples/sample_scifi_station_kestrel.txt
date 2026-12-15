@@ -1,0 +1,43 @@
+======================================================================
+TITLE: Echoes of Station Kestrel
+GENRE: Sci-Fi Odyssey (scifi)
+MODEL: gpt2
+PROTAGONIST: Commander Vance
+SAVED AT: 2026-12-11 11:08:11
+======================================================================
+
+Your cryo-pod hisses open three weeks ahead of schedule, spilling frost across the dim deck of Research Station Kestrel. Red emergency beacons pulse along the corridor, and the ship's AI speaks in broken static over the intercom: 'Hull breach in Sector 4... unknown biological signal detected near the airlock.'
+
+[Turn 2 - Player Action] > You seal your suit helmet and pull the security logs from the wall terminal
+
+Captain Vance: Are you sure? What do we know about your suit, sir?"
+
+ (The voice in the comm is interrupted by a second "NO" from an other person. The man behind the counter speaks through his headset.) Captain Kestrel! Wait here now... Oh my God I can't believe this happened to me again with all of those people!"
+
+[Turn 4 - Player Action] > You head cautiously toward the airlock in Sector 4
+
+"Yes Captain Vance, that's what I thought you'd done!" The voice echoes out.
+
+----------------------------------------------------------------------
+Total turns: 5
+Generated with AI Dungeon Story Generator (GPT-2 / GPT-Neo + Streamlit)
+
+======================================================================
+INTERACTIVE BRANCH LOG (ALTERNATIVE CONTINUATIONS OFFERED)
+======================================================================
+
+### Decision Point 1: > You seal your suit helmet and pull the security logs from the wall terminal
+- Path 1 [CHOSEN]: Captain Vance: Are you sure? What do we know about your suit, sir?"
+
+ (The voice in the comm is interrupted by a second "NO" from an other person. The man behind the counter speaks through his headset.) Captain Kestrel! Wait here now... Oh my God I can't believe this happened to me again with all of those people!"
+- Path 2: After a few hours, you return to your starship and head into the main engineering briefing room. You've been told that there's still no sign of Data on board; if he was at all present during this time... how did it happen?
+- Path 3: In the hallway, you see a small window of light over the shuttle's cargo bay. There are three people inside this compartment: Commander Vance, Captain Halsey, and Lt Lohdo Riker.
+
+### Decision Point 2: > You head cautiously toward the airlock in Sector 4
+- Path 1 [CHOSEN]: "Yes Captain Vance, that's what I thought you'd done!" The voice echoes out.
+- Path 2: (A second voice comes from the same room. The man behind you looks up at your monitor and says, "Hello?")
+
+: I have to go with my usual approach... but we will find out if they're working on something important before long! Captain Vance -I am a little concerned for this situation because our sensors are still very sensitive though..."
+- Path 3: (As your suit helmet and security logs get knocked back in place, the crew are all gone. Vance speaks through a headset that is still attached to his chest.)
+
+ 'Uh... sorry Captain. There's something wrong with it.' Commander Vance: You know what? I don't want anything done about this ship when we're just leaving you for dead now.'" [

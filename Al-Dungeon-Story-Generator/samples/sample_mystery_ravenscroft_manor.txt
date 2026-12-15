@@ -1,0 +1,49 @@
+======================================================================
+TITLE: Midnight at Ravenscroft Manor
+GENRE: Noir Mystery (mystery)
+MODEL: gpt2
+PROTAGONIST: Inspector Clara Mercer
+SAVED AT: 2026-12-11 11:07:54
+======================================================================
+
+The grandfather clock strikes twelve just as the storm cuts the manor's lights. When the emergency sconces flicker on, Lord Ravenscroft is slumped over his mahogany desk, a half-burned cipher clutched in his hand and the study window latched from the inside. Four guests stand in the doorway, each insisting they never left the parlor.
+
+[Turn 2 - Player Action] > You examine the half-burned cipher in Lord Ravenscroft's hand
+
+"I did not know you were here." The door closes behind him.
+
+ (4) A man with a large nose and long dark hair, wearing glasses that reveal his face as though he's been painted in several shades of pink or black to mask the coloration of shadows from across the room. He looks like Mr.-Grimm himself -- someone who can
+
+[Turn 4 - Player Action] > You say, "Nobody leaves this study until I inspect every pocket and alibi."
+
+The man opens the door, but he doesn't leave.
+
+ (5) A black-haired young woman with an oddly dressed face and a long nose greets you from behind. "You're here to talk about this."
+
+----------------------------------------------------------------------
+Total turns: 5
+Generated with AI Dungeon Story Generator (GPT-2 / GPT-Neo + Streamlit)
+
+======================================================================
+INTERACTIVE BRANCH LOG (ALTERNATIVE CONTINUATIONS OFFERED)
+======================================================================
+
+### Decision Point 1: > You examine the half-burned cipher in Lord Ravenscroft's hand
+- Path 1 [CHOSEN]: "I did not know you were here." The door closes behind him.
+
+ (4) A man with a large nose and long dark hair, wearing glasses that reveal his face as though he's been painted in several shades of pink or black to mask the coloration of shadows from across the room. He looks like Mr.-Grimm himself -- someone who can
+- Path 2: Your gaze falls on the half-burned cipher.
+
+, as you read it aloud in Ravenscroft's mind (you are not looking at him). You follow his lead and open the door to your house - after all this time there is no sign of Lord Ravenswold or any other suspects here either...
+- Path 3: "Well, if you are the sort of person who's interested in a bit more time with your family and friends," says Lord Ravenscroft.
+
+ "I can see why." He gestures toward one young man behind him. The other is wearing dark jeans from around his waistband; he has an open face to match them all.
+
+### Decision Point 2: > You say, "Nobody leaves this study until I inspect every pocket and alibi."
+- Path 1 [CHOSEN]: The man opens the door, but he doesn't leave.
+
+ (5) A black-haired young woman with an oddly dressed face and a long nose greets you from behind. "You're here to talk about this."
+- Path 2: (5) A man who's dressed in white shorts and a red shirt, with his eyes closed. He looks like he might have been sitting at the back of a car for hours trying to figure out how they got together when their little sister was missing!
+- Path 3: (4) The man with the long dark hair and glasses. He's bald, but looks like he is wearing a wig or something made of plastic because his eyes are so tiny that you can tell they're looking at him through what appears to be an open lens: "I don't see them much here."
+
+ (4+2=1 =3.) A
